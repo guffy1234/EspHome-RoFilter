@@ -1,0 +1,26 @@
+# OS & Editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Archives (original zip backup kept locally, unpacked files tracked)
+legacy/archive/*.zip
+
+# ESPHome & Secrets
+.esphome/
+secrets.yaml
+**/secrets.yaml
+
+# Embedded / PlatformIO / Arduino build artifacts
+.pio/
+build/
+*.hex
+*.elf
+*.bin
+*.map
+*.o
+*.d
